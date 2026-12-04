@@ -49,6 +49,6 @@ Download e notas de versão: [MNSA-Releases](https://github.com/nVictorHugo/MNSA
 
 ---
 
-<sub>🇺🇸 **English:** .NET / C# developer building end-to-end business software — WPF desktop apps, ASP.NET Core REST APIs,
+<sub>**English:** .NET / C# developer building end-to-end business software — WPF desktop apps, ASP.NET Core REST APIs,
 PostgreSQL, EF Core and Docker. Currently running MNSA, a production management system for an auto repair shop
 (service orders, inventory, receivables, Brazilian e-invoicing / NF-e).</sub>
